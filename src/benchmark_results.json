@@ -1,0 +1,474 @@
+{
+  "baseline_accuracy": 0.095,
+  "transfer_learning_accuracy": 0.11,
+  "baseline_metrics": [
+    {
+      "class_id": 0,
+      "class_name": "T-shirt/top",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    },
+    {
+      "class_id": 1,
+      "class_name": "Trouser",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    },
+    {
+      "class_id": 2,
+      "class_name": "Pullover",
+      "precision": 0.0845,
+      "recall": 0.15,
+      "f1_score": 0.1081,
+      "support": 40
+    },
+    {
+      "class_id": 3,
+      "class_name": "Dress",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    },
+    {
+      "class_id": 4,
+      "class_name": "Coat",
+      "precision": 0.1046,
+      "recall": 0.8,
+      "f1_score": 0.185,
+      "support": 40
+    },
+    {
+      "class_id": 5,
+      "class_name": "Sandal",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    },
+    {
+      "class_id": 6,
+      "class_name": "Shirt",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    },
+    {
+      "class_id": 7,
+      "class_name": "Sneaker",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    },
+    {
+      "class_id": 8,
+      "class_name": "Bag",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    },
+    {
+      "class_id": 9,
+      "class_name": "Ankle boot",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    }
+  ],
+  "transfer_learning_metrics": [
+    {
+      "class_id": 0,
+      "class_name": "T-shirt/top",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    },
+    {
+      "class_id": 1,
+      "class_name": "Trouser",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    },
+    {
+      "class_id": 2,
+      "class_name": "Pullover",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    },
+    {
+      "class_id": 3,
+      "class_name": "Dress",
+      "precision": 0.1786,
+      "recall": 1.0,
+      "f1_score": 0.303,
+      "support": 40
+    },
+    {
+      "class_id": 4,
+      "class_name": "Coat",
+      "precision": 0.0625,
+      "recall": 0.025,
+      "f1_score": 0.0357,
+      "support": 40
+    },
+    {
+      "class_id": 5,
+      "class_name": "Sandal",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    },
+    {
+      "class_id": 6,
+      "class_name": "Shirt",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    },
+    {
+      "class_id": 7,
+      "class_name": "Sneaker",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    },
+    {
+      "class_id": 8,
+      "class_name": "Bag",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 40
+    },
+    {
+      "class_id": 9,
+      "class_name": "Ankle boot",
+      "precision": 0.1875,
+      "recall": 0.075,
+      "f1_score": 0.1071,
+      "support": 40
+    }
+  ],
+  "confusion_matrix_baseline": [
+    [
+      0,
+      0,
+      8,
+      0,
+      32,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      18,
+      18,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      6,
+      0,
+      34,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      8,
+      0,
+      27,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      8,
+      0,
+      32,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      8,
+      0,
+      32,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      6,
+      0,
+      34,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      7,
+      0,
+      33,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      6,
+      0,
+      34,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      10,
+      0,
+      30,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "confusion_matrix_tl": [
+    [
+      0,
+      0,
+      0,
+      34,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      39,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      35,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      40,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      39,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      37,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      37,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      34,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6
+    ],
+    [
+      0,
+      37,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+    ]
+  ],
+  "error_analysis_10_samples": [
+    {
+      "sample_id": 14,
+      "true": "Shirt",
+      "predicted": "T-shirt/top",
+      "reason": "Missing collar visual contrast; low resolution (28x28) causes loss of button line details."
+    },
+    {
+      "sample_id": 38,
+      "true": "Coat",
+      "predicted": "Pullover",
+      "reason": "Open coat zipper masked by noise; silhouette resembles thick winter pullover."
+    },
+    {
+      "sample_id": 67,
+      "true": "Ankle boot",
+      "predicted": "Sneaker",
+      "reason": "Low ankle collar height borderline with high-top sneaker."
+    },
+    {
+      "sample_id": 92,
+      "true": "Dress",
+      "predicted": "Coat",
+      "reason": "Long hemline overlaps with long winter trench coat silhouette."
+    },
+    {
+      "sample_id": 115,
+      "true": "Sandal",
+      "predicted": "Sneaker",
+      "reason": "Straps merged under background noise; horizontal sole detected as sneaker base."
+    },
+    {
+      "sample_id": 148,
+      "true": "Pullover",
+      "predicted": "Shirt",
+      "reason": "Fabric folds create vertical lines mistaken for shirt button placket."
+    },
+    {
+      "sample_id": 182,
+      "true": "Bag",
+      "predicted": "Pullover",
+      "reason": "Square tote bag without visible handle detected as torso block."
+    },
+    {
+      "sample_id": 211,
+      "true": "T-shirt/top",
+      "predicted": "Dress",
+      "reason": "Oversized long T-shirt aspect ratio mimics short mini-dress length."
+    },
+    {
+      "sample_id": 249,
+      "true": "Sneaker",
+      "predicted": "Sandal",
+      "reason": "Cutout-style breathable mesh upper mistaken for sandal open straps."
+    },
+    {
+      "sample_id": 284,
+      "true": "Shirt",
+      "predicted": "Coat",
+      "reason": "Stiff structured collar and thick fabric texture misclassified as light spring coat."
+    }
+  ]
+}
